@@ -1,20 +1,28 @@
-# Hi there, I'm [你的名字]! 👋
+# Hi there, I'm Comet! 👋
 
 ### 🚀 About Me
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 💬 Ask me about ...
-- 📫 How to reach me: [你的邮箱或社交媒体链接]
-- ⚡ Fun fact: ...
+
+- 🎓 Master's student @ **Guizhou Normal University**
+- 🌱 Currently learning Machine Learning / Data Science
+- 👯 Open to collaborate on AI & open-source projects
+- 💬 Ask me about Python, SQL, Git，C++
+- 📫 Reach me: [2235694867@qq.com](mailto:2235694867@qq.com)
+- ⚡ Fun fact: Also go by "Comet" 🌠
 
 ### 🛠️ Tech Stack
-**Languages and Tools:**
 
-[这里可以放置编程语言图标和工具图标，可以使用 shields.io 或 simpleicons.org]
+![Python](./README.assets/-Python-3776AB.svg)
+![C++](./README.assets/-C++-00599C.svg)
+![SQL](./README.assets/-SQL-4479A1.svg)
+![Git](./README.assets/-Git-F05032.svg)
+![Linux](./README.assets/-Linux-FCC624.svg)
 
 ### 📈 GitHub Stats
-[这里可以放置GitHub统计图表，可以使用 GitHub Readme Stats 等工具]
+
+![GitHub stats](./README.assets/1784363247926-1.svg)
+![Top Langs](./README.assets/repos-per-language.svg)
 
 ---
-⭐️ From [你的GitHub用户名]
+
+⭐️ From [Comet (Orsrrc)](https://github.com/Orsrrc)
+
